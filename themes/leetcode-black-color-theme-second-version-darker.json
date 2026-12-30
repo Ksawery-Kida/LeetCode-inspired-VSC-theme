@@ -1,0 +1,49 @@
+{
+  "name": "LeetCode Dark v2 (darker)",
+  "type": "dark",
+  "colors": {
+    "editor.foreground": "#D4D4D4",
+    "editorCursor.foreground": "#AEAEAE",
+    "editorLineNumber.foreground": "#858585",
+    "editor.selectionBackground": "#264F78",
+    "editor.inactiveSelectionBackground": "#3A3A3A",
+    "editor.background": "#181818",
+    "editor.lineHighlightBackground": "#1f1f1f",
+    "sideBar.background": "#141414",
+    "activityBar.background": "#141414",
+    "statusBar.background": "#141414",
+    "statusBar.foreground": "#858585",
+    "statusBar.border": "#141414",
+    "statusBar.noFolderBackground": "#141414",
+    "statusBar.debuggingBackground": "#141414",
+    "statusBar.debuggingForeground": "#858585"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment"
+      ],
+      "settings": {
+        "foreground": "#6A9955",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage.type"
+      ],
+      "settings": {
+        "foreground": "#569CD6"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#B5CEA8"
+      }
+    }
+  ]
+}
